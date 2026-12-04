@@ -27,7 +27,7 @@ class SteadyStateIncompressible:
         self.states.append(inlet_state)
 
 
-        for i, component in enumerate(self.line):
+        for _, component in enumerate(self.line):
         
 
 
