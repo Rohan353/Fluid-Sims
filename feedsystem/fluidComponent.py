@@ -1,4 +1,4 @@
-from turbojet.utils.state import TurboState
+from state import TurboState
 import numpy as np
 
 

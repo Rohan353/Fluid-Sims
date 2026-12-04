@@ -1,6 +1,5 @@
 import CoolProp.CoolProp as cp
 import numpy as np
-from .logging import log
 
 
 class TurboState:

@@ -1,5 +1,5 @@
 
-from turbojet.utils.state import TurboState
+from state import TurboState
 from scipy.optimize import brentq
 import pandas as pd
 
